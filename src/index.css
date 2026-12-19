@@ -5,6 +5,9 @@
   --line: #e8e8ea;
   --line-soft: #f1f1f3;
   --hover: #000000;
+  /* Spacing scale: big dividers between sections, small ones between entries. */
+  --section-gap: 40px;
+  --entry-gap: 14px;
 }
 
 :root[data-theme="dark"] {
@@ -115,7 +118,7 @@ footer a:hover {
 }
 
 .gallery + section {
-  margin-top: 40px;
+  margin-top: var(--section-gap);
 }
 
 .hero h1 {
@@ -151,9 +154,16 @@ footer a:hover {
 /* Sections */
 /* Each section gets a full-width divider above it. */
 section {
-  margin-top: 48px;
-  padding-top: 28px;
+  margin-top: var(--section-gap);
+  padding-top: var(--section-gap);
   border-top: 1px solid var(--line);
+}
+
+/* Nothing inside a section adds extra space before the next divider. */
+section > :last-child,
+.entry-body > :last-child,
+.entry li:last-child {
+  margin-bottom: 0;
 }
 
 .hero {
@@ -172,7 +182,16 @@ h2 {
 /* Experience / project entries */
 /* Entries are separated by a short, faint line that starts under the text, not the logo. */
 .entry {
-  padding: 12px 0;
+  padding: var(--entry-gap) 0;
+}
+
+/* The first and last entries sit flush with the section label and the next divider. */
+.entry:first-of-type {
+  padding-top: 0;
+}
+
+.entry:last-of-type {
+  padding-bottom: 0;
 }
 
 .entry + .entry {
@@ -319,8 +338,8 @@ iframe {
 footer {
   display: flex;
   justify-content: space-between;
-  margin-top: 40px;
-  padding-top: 16px;
+  margin-top: var(--section-gap);
+  padding-top: 20px;
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-size: 14px;
