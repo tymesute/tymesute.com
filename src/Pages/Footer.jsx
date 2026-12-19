@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="row">
         <p>&copy; 2024 Tyme Suteesopon. All rights reserved.</p>
         <a
-          href="https://github.com/Tymeee/personal-website-v2"
+          href="https://github.com/tymesute/tymesute.com"
           target="_blank"
           style={{ display: "inline-block", paddingTop: "15px" }}
         >

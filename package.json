@@ -3,7 +3,7 @@
   "private": false,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://tymeee.github.io",
+  "homepage": "https://www.tymesute.com",
   "scripts": {
     "dev": "vite",
     "test": "vitest",

@@ -1,6 +1,6 @@
 import linkedinLogo from "/src/assets/linkedinver1.svg";
 import instagramLogo from "/src/assets/instagram2ver1.svg";
-import githubLogo from "/Users/tymesuteesopon/personal-website-v2/src/assets/githubver1.svg";
+import githubLogo from "/src/assets/githubver1.svg";
 
 export default function Contacts() {
   return (
@@ -45,7 +45,7 @@ export default function Contacts() {
       <div className="row-logo">
         <a
           id="github-link"
-          href="https://github.com/Tymeee"
+          href="https://github.com/tymesute"
           target="_blank"
           rel="noreferrer"
         >

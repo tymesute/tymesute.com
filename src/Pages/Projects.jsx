@@ -95,7 +95,7 @@ export default function Projects() {
         <>
           Github:{" "}
           <a
-            href="https://github.com/Tymeee/Covid19TH"
+            href="https://github.com/tymesute/Covid19TH"
             style={{ textDecoration: "underline" }}
           >
             link
@@ -115,7 +115,7 @@ export default function Projects() {
         <>
           Github:{" "}
           <a
-            href="https://github.com/Tymeee/code4community"
+            href="https://github.com/tymesute/code4community"
             style={{ textDecoration: "underline" }}
           >
             link
