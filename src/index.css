@@ -7,7 +7,7 @@
   --hover: #000000;
   /* Spacing scale: big dividers between sections, small ones between entries. */
   --section-gap: 40px;
-  --entry-gap: 14px;
+  --entry-gap: 20px;
 }
 
 :root[data-theme="dark"] {
