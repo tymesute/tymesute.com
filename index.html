@@ -7,9 +7,15 @@
     <meta http-equiv="pragma" content="no-cache" />
     <!-- <link rel="icon" type="image/svg+xml" href="/vite.svg" /> -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>tymesute</title>
-    <script type="module" crossorigin src="/assets/index-cPnqKUTh.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CHBoOkBB.css">
+    <script>
+      document.documentElement.dataset.theme =
+        localStorage.getItem("theme") ||
+        (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    </script>
+    <title>Tyme Suteesopon</title>
+    <meta name="description" content="Tyme Suteesopon: software engineer and Computer Science student at Northeastern University." />
+    <script type="module" crossorigin src="/assets/index-DaaW2o5L.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-B0MjHP9h.css">
   </head>
   <body>
     <div id="root"></div>
