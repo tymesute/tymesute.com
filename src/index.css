@@ -3,6 +3,7 @@
   --fg: #111111;
   --muted: #6e6e73;
   --line: #e8e8ea;
+  --line-soft: #f1f1f3;
   --hover: #000000;
 }
 
@@ -11,6 +12,7 @@
   --fg: #ececee;
   --muted: #8e8e93;
   --line: #26262a;
+  --line-soft: #1b1b1e;
   --hover: #ffffff;
   color-scheme: dark;
 }
@@ -112,6 +114,10 @@ footer a:hover {
   padding-top: 36px;
 }
 
+.gallery + section {
+  margin-top: 40px;
+}
+
 .hero h1 {
   font-size: 28px;
   font-weight: 600;
@@ -143,8 +149,15 @@ footer a:hover {
 }
 
 /* Sections */
+/* Each section gets a full-width divider above it. */
 section {
-  margin-top: 56px;
+  margin-top: 48px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.hero {
+  border-top: 0;
 }
 
 h2 {
@@ -157,13 +170,13 @@ h2 {
 }
 
 /* Experience / project entries */
+/* Entries are separated by a short, faint line that starts under the text, not the logo. */
 .entry {
-  border-top: 1px solid var(--line);
-  padding: 14px 0;
+  padding: 12px 0;
 }
 
-.entry:last-of-type {
-  border-bottom: 1px solid var(--line);
+.entry + .entry {
+  background: linear-gradient(var(--line-soft), var(--line-soft)) 48px 0 / calc(100% - 48px) 1px no-repeat;
 }
 
 .entry summary {
